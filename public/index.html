@@ -1,0 +1,533 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>StudyNotion</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <button class="logo" onclick="showPage('home-page')">StudyNotion</button>
+    <ul>
+        <li><button class="nav-link" onclick="showPage('home-page')">Home</button></li>
+        <li><button class="nav-link" onclick="showPage('courses-page'); loadCourses('all-courses-grid')">Courses</button></li>
+    </ul>
+    <div class="nav-btns" id="guest-btns">
+        <button class="btn-secondary" onclick="showPage('login-page')">Login</button>
+        <button class="btn-primary" onclick="showPage('signup-page')">Sign Up</button>
+    </div>
+    <div class="nav-btns" id="user-btns" style="display:none">
+        <button class="btn-icon" onclick="showPage('wishlist-page'); loadWishlist()" title="Wishlist">❤️</button>
+        <button class="btn-icon" onclick="showPage('cart-page'); loadCart()" title="Cart">🛒 <span id="cart-count"></span></button>
+        <button class="btn-secondary" onclick="showPage('dashboard-page'); loadDashboard()">👤 <span id="user-name"></span></button>
+        <button class="btn-primary" onclick="logout()">Logout</button>
+    </div>
+</nav>
+
+<!-- BREADCRUMB BAR -->
+<div class="breadcrumb-bar" id="breadcrumb" style="display:none"></div>
+
+
+<!-- HOME PAGE -->
+<div class="page active" id="home-page">
+
+    <!-- HERO SECTION -->
+    <div class="home-hero">
+        <div class="home-hero-badge" onclick="showPage('signup-page')">
+            Become an Instructor ▾
+        </div>
+        <h1>Empower Your Future with <span class="highlight">Coding Skills</span></h1>
+        <p>With our online coding courses, you can learn at your own pace, from anywhere in the world, and get access to a wealth of resources including hands-on projects, quizzes, and personalized feedback from instructors.</p>
+        <div class="home-hero-btns">
+            <button class="btn-primary home-btn" onclick="showPage('courses-page'); loadCourses('all-courses-grid')">Learn More</button>
+            <button class="btn-outline home-btn" onclick="showPage('signup-page')">Book a Demo</button>
+        </div>
+        <div class="home-hero-img">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900&q=80" alt="Students learning together">
+        </div>
+    </div>
+
+    <!-- UNLOCK SECTION -->
+    <div class="home-unlock">
+        <div class="home-unlock-left">
+            <h2>Unlock your <span class="highlight">coding potential</span><br>with our online courses.</h2>
+            <p>Our courses are designed and taught by industry experts who have years of experience in coding and are passionate about sharing their knowledge with you.</p>
+            <div style="display:flex; gap:12px; margin-top:30px">
+                <button class="btn-primary home-btn" onclick="showPage('courses-page'); loadCourses('all-courses-grid')">Try It Yourself →</button>
+                <button class="btn-outline home-btn" onclick="showPage('courses-page'); loadCourses('all-courses-grid')">Learn More</button>
+            </div>
+        </div>
+        <div class="home-code-block">
+            <div class="code-dots"><span></span><span></span><span></span></div>
+            <pre><code><span class="c-tag">&lt;!DOCTYPE html&gt;</span>
+<span class="c-tag">&lt;html&gt;</span>
+  <span class="c-tag">&lt;head&gt;</span>
+    <span class="c-tag">&lt;title&gt;</span><span class="c-val">Example</span><span class="c-tag">&lt;/title&gt;</span>
+    <span class="c-tag">&lt;link</span> <span class="c-attr">rel=</span><span class="c-val">"stylesheet"</span> <span class="c-attr">href=</span><span class="c-val">"styles.css"</span><span class="c-tag">&gt;</span>
+  <span class="c-tag">&lt;/head&gt;</span>
+  <span class="c-tag">&lt;body&gt;</span>
+    <span class="c-tag">&lt;h1&gt;</span><span class="c-val">&lt;a href=</span><span class="c-attr">"/"</span><span class="c-val">&gt;Home&lt;/a&gt;</span><span class="c-tag">&lt;/h1&gt;</span>
+    <span class="c-tag">&lt;ul&gt;</span>
+      <span class="c-tag">&lt;li&gt;</span><span class="c-val">&lt;a href=</span><span class="c-attr">"one"</span><span class="c-val">&gt;One&lt;/a&gt;</span><span class="c-tag">&lt;/li&gt;</span>
+      <span class="c-tag">&lt;li&gt;</span><span class="c-val">&lt;a href=</span><span class="c-attr">"two"</span><span class="c-val">&gt;Two&lt;/a&gt;</span><span class="c-tag">&lt;/li&gt;</span>
+      <span class="c-tag">&lt;li&gt;</span><span class="c-val">&lt;a href=</span><span class="c-attr">"three"</span><span class="c-val">&gt;Three&lt;/a&gt;</span><span class="c-tag">&lt;/li&gt;</span>
+    <span class="c-tag">&lt;/ul&gt;</span>
+  <span class="c-tag">&lt;/body&gt;</span>
+<span class="c-tag">&lt;/html&gt;</span></code></pre>
+        </div>
+    </div>
+
+    <!-- START CODING SECTION -->
+    <div class="home-start">
+        <div>
+        <div class="home-code-block small">
+            <div class="code-dots"><span></span><span></span><span></span></div>
+            <pre><code><span class="c-tag">&lt;!DOCTYPE html&gt;</span>
+<span class="c-tag">&lt;html&gt;</span>
+  <span class="c-tag">&lt;head&gt;</span>
+    <span class="c-tag">&lt;title&gt;</span><span class="c-val">Example</span><span class="c-tag">&lt;/title&gt;</span>
+    <span class="c-tag">&lt;link</span> <span class="c-attr">rel=</span><span class="c-val">"stylesheet"</span> <span class="c-attr">href=</span><span class="c-val">"styles.css"</span><span class="c-tag">&gt;</span>
+  <span class="c-tag">&lt;/head&gt;</span>
+  <span class="c-tag">&lt;body&gt;</span>
+    <span class="c-tag">&lt;h1&gt;</span><span class="c-val">&lt;a href=</span><span class="c-attr">"/"</span><span class="c-val">&gt;Home&lt;/a&gt;</span><span class="c-tag">&lt;/h1&gt;</span>
+    <span class="c-tag">&lt;ul&gt;</span>
+      <span class="c-tag">&lt;li&gt;</span><span class="c-val">&lt;a href=</span><span class="c-attr">"one"</span><span class="c-val">&gt;One&lt;/a&gt;</span><span class="c-tag">&lt;/li&gt;</span>
+      <span class="c-tag">&lt;li&gt;</span><span class="c-val">&lt;a href=</span><span class="c-attr">"two"</span><span class="c-val">&gt;Two&lt;/a&gt;</span><span class="c-tag">&lt;/li&gt;</span>
+      <span class="c-tag">&lt;li&gt;</span><span class="c-val">&lt;a href=</span><span class="c-attr">"three"</span><span class="c-val">&gt;Three&lt;/a&gt;</span><span class="c-tag">&lt;/li&gt;</span>
+    <span class="c-tag">&lt;/ul&gt;</span>
+  <span class="c-tag">&lt;/body&gt;</span>
+<span class="c-tag">&lt;/html&gt;</span></code></pre>
+        </div>
+        <div class="home-start-right">
+            <h2>Start <span class="highlight">coding</span><br>in seconds</h2>
+            <p>Go ahead, give it a try. Our hands-on learning environment means you'll be writing real code from your very first lesson.</p>
+            <div style="display:flex; gap:12px; margin-top:30px">
+                <button class="btn-primary home-btn" onclick="showPage('courses-page'); loadCourses('all-courses-grid')">Continue Lesson →</button>
+                <button class="btn-outline home-btn" onclick="showPage('courses-page'); loadCourses('all-courses-grid')">Learn More</button>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <!-- FEATURED COURSES -->
+    <div class="home-courses-section">
+        <div class="home-courses-header">
+            <div>
+                <h2>Featured <span class="highlight">Courses</span></h2>
+                <p>Explore our top-rated courses taught by industry experts</p>
+            </div>
+            <button class="btn-outline home-btn" onclick="showPage('courses-page'); loadCourses('all-courses-grid')">View All Courses →</button>
+        </div>
+        <div class="courses-grid" id="home-courses-grid"><p style="color:#aaa">Loading...</p></div>
+    </div>
+
+    <!-- STATS BANNER -->
+    <div class="home-stats">
+        <div class="home-stat">
+            <h3>5,000+</h3>
+            <p>Active Students</p>
+        </div>
+        <div class="home-stat-divider"></div>
+        <div class="home-stat">
+            <h3>10+</h3>
+            <p>Expert Instructors</p>
+        </div>
+        <div class="home-stat-divider"></div>
+        <div class="home-stat">
+            <h3>100+</h3>
+            <p>Courses Available</p>
+        </div>
+        <div class="home-stat-divider"></div>
+        <div class="home-stat">
+            <h3>4.8★</h3>
+            <p>Average Rating</p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="home-footer">
+        <div class="footer-top">
+            <div class="footer-left">
+                <div class="footer-logo">StudyNotion</div>
+                <p>Empowering learners worldwide with quality coding education.</p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <h4>Learn</h4>
+                    <button class="footer-link" onclick="showPage('courses-page'); loadCourses('all-courses-grid')">All Courses</button>
+                    <button class="footer-link" onclick="showPage('signup-page')">Sign Up Free</button>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <button class="footer-link">About Us</button>
+                    <button class="footer-link">Contact</button>
+                </div>
+            </div>
+        </div>
+        <p class="footer-copy">© 2024 StudyNotion. All rights reserved.</p>
+    </footer>
+
+</div>
+
+
+<!-- COURSES PAGE -->
+<div class="page" id="courses-page">
+    <div class="courses-section">
+        <h2>All Courses</h2>
+        <p>Browse and enroll in any course</p>
+
+        <!-- instructor only: add course -->
+        <div class="add-course-box" id="add-course-box" style="display:none">
+            <h3>➕ Add New Course</h3>
+            <div class="msg" id="course-msg"></div>
+            <div class="course-form-row">
+                <div>
+                    <label for="c-title">Title</label>
+                    <input type="text" id="c-title" placeholder="Course title">
+                </div>
+                <div>
+                    <label for="c-instructor">Instructor</label>
+                    <input type="text" id="c-instructor" placeholder="Instructor name">
+                </div>
+                <div>
+                    <label for="c-price">Price (₹)</label>
+                    <input type="number" id="c-price" placeholder="999">
+                </div>
+                <div>
+                    <label for="c-category">Category</label>
+                    <select id="c-category">
+                        <option value="cat1">Web Dev</option>
+                        <option value="cat2">Data Science</option>
+                        <option value="cat3">Mobile</option>
+                        <option value="cat4">Cloud</option>
+                    </select>
+                </div>
+            </div>
+            <label for="c-desc">Description</label>
+            <input type="text" id="c-desc" placeholder="Short description">
+            <button class="btn-primary" onclick="addCourse()">Add Course</button>
+        </div>
+
+        <!-- student only: rate box -->
+        <div class="add-course-box" id="rate-course-box" style="display:none">
+            <h3>⭐ Rate a Course</h3>
+            <div class="course-form-row">
+                <div>
+                    <label for="r-course-id">Course ID</label>
+                    <input type="text" id="r-course-id" placeholder="c1">
+                </div>
+                <div>
+                    <label for="r-rating">Rating (1-5)</label>
+                    <input type="number" id="r-rating" placeholder="5" min="1" max="5">
+                </div>
+            </div>
+            <div class="msg" id="rate-msg"></div>
+            <button class="btn-primary" onclick="rateCourse()">Submit Rating</button>
+        </div>
+
+        <div class="courses-grid" id="all-courses-grid"><p>Loading...</p></div>
+    </div>
+    <footer><p>© 2024 StudyNotion. All rights reserved.</p></footer>
+</div>
+
+
+<!-- COURSE CONTENT PAGE -->
+<div class="page" id="content-page">
+    <div class="courses-section">
+        <button class="link-btn" onclick="goBack()" style="margin-bottom:20px; font-size:14px">← Back</button>
+        <div id="content-header"></div>
+        <div id="content-sections"></div>
+    </div>
+    <footer><p>© 2024 StudyNotion. All rights reserved.</p></footer>
+</div>
+
+
+<!-- WISHLIST PAGE -->
+<div class="page" id="wishlist-page">
+    <div class="courses-section">
+        <h2>❤️ My Wishlist</h2>
+        <p>Courses you have saved for later</p>
+        <div class="msg" id="wishlist-msg"></div>
+        <div class="courses-grid" id="wishlist-grid"><p>Loading...</p></div>
+    </div>
+    <footer><p>© 2024 StudyNotion. All rights reserved.</p></footer>
+</div>
+
+
+<!-- CART PAGE -->
+<div class="page" id="cart-page">
+    <div class="cart-layout">
+        <div class="cart-left">
+            <h2>🛒 My Cart</h2>
+            <p>Review your courses before purchasing</p>
+            <div class="msg" id="cart-msg"></div>
+            <div id="cart-items"><p>Loading...</p></div>
+        </div>
+        <div class="cart-right">
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+                <div class="summary-row">
+                    <span>Courses</span>
+                    <span id="cart-count-summary">0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Total</span>
+                    <span id="cart-total">₹0</span>
+                </div>
+                <button class="btn-primary" style="width:100%; margin-top:15px" onclick="checkout()">
+                    Proceed to Checkout
+                </button>
+                <button class="btn-secondary" style="width:100%; margin-top:10px" onclick="showPage('courses-page'); loadCourses('all-courses-grid')">
+                    Continue Shopping
+                </button>
+            </div>
+        </div>
+    </div>
+    <footer><p>© 2024 StudyNotion. All rights reserved.</p></footer>
+</div>
+
+
+<!-- LOGIN PAGE -->
+<div class="page" id="login-page">
+    <div class="auth-wrapper">
+        <div class="auth-box">
+            <h2>Welcome Back</h2>
+            <p>Login to continue learning</p>
+            <div class="msg" id="login-msg"></div>
+            <label for="login-email">Email</label>
+            <input type="email" id="login-email" placeholder="you@example.com">
+            <label for="login-pw">Password</label>
+            <input type="password" id="login-pw" placeholder="your password">
+            <div style="text-align:right; margin-bottom:15px">
+                <button class="link-btn" onclick="showPage('forgot-page')">Forgot password?</button>
+            </div>
+            <button class="btn-primary" onclick="login()">Login</button>
+            <div class="switch">Don't have an account? <button class="link-btn" onclick="showPage('signup-page')">Sign up</button></div>
+        </div>
+    </div>
+</div>
+
+
+<!-- SIGNUP PAGE -->
+<div class="page" id="signup-page">
+    <div class="auth-wrapper">
+        <div class="auth-box">
+            <h2>Create Account</h2>
+            <p>Join thousands of learners</p>
+            <div class="msg" id="signup-msg"></div>
+            <label for="signup-name">Full Name</label>
+            <input type="text" id="signup-name" placeholder="Rahul Singh">
+            <label for="signup-email">Email</label>
+            <input type="email" id="signup-email" placeholder="you@example.com">
+            <label for="signup-pw">Password</label>
+            <input type="password" id="signup-pw" placeholder="min 8 characters">
+            <label for="signup-role">I am a</label>
+            <select id="signup-role">
+                <option value="Student">Student</option>
+                <option value="Instructor">Instructor</option>
+            </select>
+            <button class="btn-primary" onclick="signup()">Create Account</button>
+            <div class="switch">Already have an account? <button class="link-btn" onclick="showPage('login-page')">Login</button></div>
+        </div>
+    </div>
+</div>
+
+
+<!-- OTP PAGE -->
+<div class="page" id="otp-page">
+    <div class="auth-wrapper">
+        <div class="auth-box" style="text-align:center">
+            <h2>Verify Email</h2>
+            <p>Enter the 4 digit OTP sent to your email</p>
+            <div class="msg" id="otp-msg"></div>
+            <div class="otp-boxes">
+                <input type="text" maxlength="1">
+                <input type="text" maxlength="1">
+                <input type="text" maxlength="1">
+                <input type="text" maxlength="1">
+            </div>
+            <button class="btn-primary" onclick="verifyOtp()">Verify OTP</button>
+            <div class="switch" style="margin-top:15px">
+                <button class="link-btn" onclick="showPage('signup-page')">Go back</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- FORGOT PASSWORD PAGE -->
+<div class="page" id="forgot-page">
+    <div class="auth-wrapper">
+        <div class="auth-box">
+            <h2>Forgot Password</h2>
+            <p>Enter your email to get a reset link</p>
+            <div class="msg" id="forgot-msg"></div>
+            <label for="forgot-email">Email</label>
+            <input type="email" id="forgot-email" placeholder="you@example.com">
+            <button class="btn-primary" onclick="forgotPassword()">Send Reset Link</button>
+            <div class="switch"><button class="link-btn" onclick="showPage('login-page')">Back to Login</button></div>
+        </div>
+    </div>
+</div>
+
+
+<!-- DASHBOARD PAGE -->
+<div class="page" id="dashboard-page">
+    <div class="dashboard">
+
+        <div class="sidebar">
+            <button class="sidebar-item active" id="sidebar-overview" onclick="switchTab('overview')">📊 Overview</button>
+
+            <!-- student only -->
+            <button class="sidebar-item student-only" id="sidebar-courses" onclick="switchTab('courses')">📚 My Courses</button>
+            <button class="sidebar-item student-only" onclick="showPage('wishlist-page'); loadWishlist()">❤️ Wishlist</button>
+            <button class="sidebar-item student-only" onclick="showPage('cart-page'); loadCart()">🛒 Cart</button>
+
+            <!-- instructor only -->
+            <button class="sidebar-item instructor-only" id="sidebar-addcourse" onclick="switchTab('addcourse')">➕ Add Course</button>
+            <button class="sidebar-item instructor-only" id="sidebar-manage" onclick="switchTab('manage')">⚙️ Manage Courses</button>
+            <button class="sidebar-item instructor-only" id="sidebar-insights" onclick="switchTab('insights')">📈 Insights</button>
+
+
+            <!-- admin only -->
+            <button class="sidebar-item admin-only" id="sidebar-admin-overview" onclick="switchTab('admin-overview')">🏠 Dashboard</button>
+            <button class="sidebar-item admin-only" id="sidebar-admin-insights" onclick="switchTab('admin-insights')">📈 Platform Insights</button>
+            <button class="sidebar-item admin-only" id="sidebar-admin-instructors" onclick="switchTab('admin-instructors')">🎓 Instructors</button>
+            <button class="sidebar-item admin-only" id="sidebar-admin-students" onclick="switchTab('admin-students')">👥 Students</button>
+            <button class="sidebar-item admin-only" id="sidebar-admin-courses" onclick="switchTab('admin-courses')">📚 All Courses</button>
+            <!-- common -->
+            <button class="sidebar-item" id="sidebar-profile" onclick="switchTab('profile')">👤 Profile</button>
+            <button class="sidebar-item" onclick="showPage('courses-page'); loadCourses('all-courses-grid')">🔍 Browse Courses</button>
+            <button class="sidebar-item" onclick="logout()" style="color:#e74c3c">🚪 Logout</button>
+        </div>
+
+        <div class="dash-content">
+
+            <!-- overview tab -->
+            <div class="tab-content" id="tab-overview">
+                <h2 id="dash-name">Hey there 👋</h2>
+                <p id="dash-role" style="color:#f5c518; font-weight:bold; margin-bottom:20px"></p>
+                <div style="display:flex; gap:20px; margin-bottom:30px; flex-wrap:wrap">
+                    <div class="stat-card">
+                        <p id="enrolled-count-label">Enrolled Courses</p>
+                        <h3 id="enrolled-count">0</h3>
+                    </div>
+                    <div class="stat-card student-only">
+                        <p>Wishlist</p>
+                        <h3 id="wishlist-count">0</h3>
+                    </div>
+                    <div class="stat-card student-only">
+                        <p>In Cart</p>
+                        <h3 id="cart-count-dash">0</h3>
+                    </div>
+                    <div class="stat-card instructor-only">
+                        <p>Total Views</p>
+                        <h3 id="total-views">0</h3>
+                    </div>
+                    <div class="stat-card instructor-only">
+                        <p>Total Students</p>
+                        <h3 id="total-students">0</h3>
+                    </div>
+                </div>
+                <div id="tab-enrolled-label">
+                    <h3 style="margin-bottom:15px">📚 My Enrolled Courses</h3>
+                    <div class="courses-grid" id="enrolled-courses"><p>Loading...</p></div>
+                </div>
+                <div id="tab-mycourses-label" style="display:none">
+                    <h3 style="margin-bottom:15px">🎓 My Created Courses</h3>
+                    <div class="courses-grid" id="enrolled-courses"><p>Loading...</p></div>
+                </div>
+            </div>
+
+            <!-- student: my courses tab -->
+            <div class="tab-content" id="tab-courses" style="display:none">
+                <h2>📚 My Enrolled Courses</h2>
+                <p>All courses you are currently enrolled in</p>
+                <div class="courses-grid" id="enrolled-courses-2"><p>Loading...</p></div>
+            </div>
+
+            <!-- instructor: add course tab -->
+            <div class="tab-content" id="tab-addcourse" style="display:none">
+                <h2>➕ Add New Course</h2>
+                <p>Create a new course for students</p>
+                <div class="msg" id="dash-course-msg"></div>
+                <div style="max-width:600px">
+                    <div class="course-form-row" style="grid-template-columns:1fr 1fr">
+                        <div>
+                            <label for="d-title">Title</label>
+                            <input type="text" id="d-title" placeholder="Course title">
+                        </div>
+                        <div>
+                            <label for="d-price">Price (₹)</label>
+                            <input type="number" id="d-price" placeholder="999">
+                        </div>
+                    </div>
+                    <label for="d-category">Category</label>
+                    <select id="d-category">
+                        <option value="cat1">Web Dev</option>
+                        <option value="cat2">Data Science</option>
+                        <option value="cat3">Mobile</option>
+                        <option value="cat4">Cloud</option>
+                    </select>
+                    <label for="d-desc">Description</label>
+                    <input type="text" id="d-desc" placeholder="Short description">
+                    <button class="btn-primary" style="margin-top:15px" onclick="addCourseFromDashboard()">Add Course</button>
+                </div>
+            </div>
+
+            <!-- instructor: manage courses tab -->
+            <div class="tab-content" id="tab-manage" style="display:none">
+                <h2>⚙️ Manage My Courses</h2>
+                <p>Edit or delete your courses</p>
+                <div class="courses-grid" id="manage-courses-grid"><p>Loading...</p></div>
+            </div>
+
+            <!-- instructor: insights tab -->
+            <div class="tab-content" id="tab-insights" style="display:none">
+                <h2>📈 Course Insights</h2>
+                <p>Views, clicks and student metrics for your courses</p>
+                <div id="insights-grid"></div>
+            </div>
+
+            <!-- profile tab -->
+            <div class="tab-content" id="tab-profile" style="display:none">
+                <h2>👤 My Profile</h2>
+                <p>View and update your account details</p>
+                <div class="msg" id="profile-msg"></div>
+                <div style="max-width:400px">
+                    <div class="profile-avatar">
+                        <div class="avatar-circle" id="avatar-initials"></div>
+                    </div>
+                    <label for="profile-name">Full Name</label>
+                    <input type="text" id="profile-name">
+                    <label for="profile-email">Email</label>
+                    <input type="email" id="profile-email" disabled style="opacity:0.6">
+                    <label for="profile-role">Role</label>
+                    <input type="text" id="profile-role" disabled style="opacity:0.6">
+                    <button class="btn-primary" onclick="updateProfile()">Save Changes</button>
+                </div>
+            </div>
+
+
+            <!-- admin: overview tab -->
+            <div class="tab-content" id="tab-admin-overview" style="display:none">
+                <h2>🏠 Admin Dashboard</h2>
+                <p style="color:#777; margin-bottom:25px">Platform overview — all users, courses and revenue</p>
+                <div class="admin-stats-grid" id="admin-stats-grid">
+                    <p>Loading...</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<script src="main.js"></script>
+<script src="auth.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+</html>
