@@ -1,0 +1,459 @@
+{
+    "courses": [
+        {
+            "id": "c1",
+            "title": "Web Development Bootcamp",
+            "instructor": "u2",
+            "category": "cat1",
+            "price": 1999,
+            "description": "Learn HTML, CSS, JavaScript, Node.js and Express from scratch",
+            "sections": [
+                {
+                    "id": "s1",
+                    "title": "HTML Basics",
+                    "lectures": 10,
+                    "content": "Intro to HTML tags, forms, tables, semantic elements"
+                },
+                {
+                    "id": "s2",
+                    "title": "CSS Styling",
+                    "lectures": 8,
+                    "content": "Box model, flexbox, grid, animations and responsive design"
+                },
+                {
+                    "id": "s3",
+                    "title": "JavaScript",
+                    "lectures": 15,
+                    "content": "Variables, functions, DOM manipulation, fetch API"
+                }
+            ],
+            "studentsEnrolled": [
+                "u1"
+            ],
+            "ratings": [
+                5,
+                4,
+                5,
+                4
+            ],
+            "rating": 4.8,
+            "views": 320,
+            "clicks": 85
+        },
+        {
+            "id": "c2",
+            "title": "Data Science with Python",
+            "instructor": "u3",
+            "category": "cat2",
+            "price": 2499,
+            "description": "Master Python, Pandas, NumPy and Machine Learning basics",
+            "sections": [
+                {
+                    "id": "s1",
+                    "title": "Python Basics",
+                    "lectures": 12,
+                    "content": "Syntax, loops, functions, OOP in Python"
+                },
+                {
+                    "id": "s2",
+                    "title": "Data Visualization",
+                    "lectures": 9,
+                    "content": "Matplotlib, Seaborn, Pandas dataframes and charts"
+                },
+                {
+                    "id": "s3",
+                    "title": "Machine Learning Intro",
+                    "lectures": 11,
+                    "content": "Scikit-learn, regression, classification basics"
+                }
+            ],
+            "studentsEnrolled": [],
+            "ratings": [
+                4,
+                5,
+                4,
+                5,
+                4
+            ],
+            "rating": 4.5,
+            "views": 210,
+            "clicks": 60
+        },
+        {
+            "id": "c3",
+            "title": "React JS Complete Guide",
+            "instructor": "u2",
+            "category": "cat1",
+            "price": 1799,
+            "description": "Learn React JS from scratch to advanced level with real projects",
+            "sections": [
+                {
+                    "id": "s1",
+                    "title": "React Basics",
+                    "lectures": 14,
+                    "content": "JSX, components, props, state basics"
+                },
+                {
+                    "id": "s2",
+                    "title": "Hooks",
+                    "lectures": 10,
+                    "content": "useState, useEffect, useContext, custom hooks"
+                },
+                {
+                    "id": "s3",
+                    "title": "React Router & Redux",
+                    "lectures": 8,
+                    "content": "Client side routing and global state management"
+                }
+            ],
+            "studentsEnrolled": [
+                "u1"
+            ],
+            "ratings": [
+                5,
+                4,
+                5
+            ],
+            "rating": 4.9,
+            "views": 450,
+            "clicks": 120
+        },
+        {
+            "id": "c4",
+            "title": "UI/UX Design Fundamentals",
+            "instructor": "u3",
+            "category": "cat3",
+            "price": 1499,
+            "description": "Design beautiful interfaces using Figma, wireframing and design systems",
+            "sections": [
+                {
+                    "id": "s1",
+                    "title": "Design Principles",
+                    "lectures": 8,
+                    "content": "Color theory, typography, spacing and visual hierarchy"
+                },
+                {
+                    "id": "s2",
+                    "title": "Figma Basics",
+                    "lectures": 10,
+                    "content": "Frames, components, auto layout and prototyping"
+                },
+                {
+                    "id": "s3",
+                    "title": "User Research",
+                    "lectures": 6,
+                    "content": "User personas, journey maps and usability testing"
+                }
+            ],
+            "studentsEnrolled": [],
+            "ratings": [
+                5,
+                5,
+                4,
+                5
+            ],
+            "rating": 4.7,
+            "views": 180,
+            "clicks": 55
+        },
+        {
+            "id": "c5",
+            "title": "Node.js & Express Backend",
+            "instructor": "u2",
+            "category": "cat1",
+            "price": 1899,
+            "description": "Build scalable REST APIs with Node.js, Express, and MongoDB",
+            "sections": [
+                {
+                    "id": "s1",
+                    "title": "Node.js Core",
+                    "lectures": 10,
+                    "content": "Modules, file system, events, streams"
+                },
+                {
+                    "id": "s2",
+                    "title": "Express Framework",
+                    "lectures": 12,
+                    "content": "Routing, middleware, error handling, MVC pattern"
+                },
+                {
+                    "id": "s3",
+                    "title": "MongoDB & Mongoose",
+                    "lectures": 9,
+                    "content": "Schema design, CRUD operations, aggregation"
+                }
+            ],
+            "studentsEnrolled": [],
+            "ratings": [
+                4,
+                5,
+                5,
+                4,
+                5
+            ],
+            "rating": 4.6,
+            "views": 290,
+            "clicks": 78
+        },
+        {
+            "id": "c6",
+            "title": "AWS Cloud Practitioner",
+            "instructor": "u3",
+            "category": "cat4",
+            "price": 2999,
+            "description": "Get certified in AWS — EC2, S3, Lambda, RDS and core cloud concepts",
+            "sections": [
+                {
+                    "id": "s1",
+                    "title": "Cloud Basics",
+                    "lectures": 7,
+                    "content": "What is cloud, IaaS, PaaS, SaaS, AWS regions and AZs"
+                },
+                {
+                    "id": "s2",
+                    "title": "Core AWS Services",
+                    "lectures": 14,
+                    "content": "EC2, S3, RDS, VPC, IAM in depth"
+                },
+                {
+                    "id": "s3",
+                    "title": "Serverless & Lambda",
+                    "lectures": 8,
+                    "content": "Functions as a service, API Gateway, event triggers"
+                }
+            ],
+            "studentsEnrolled": [],
+            "ratings": [
+                5,
+                4,
+                5,
+                5
+            ],
+            "rating": 4.8,
+            "views": 340,
+            "clicks": 95
+        },
+        {
+            "id": "c7",
+            "title": "Flutter Mobile App Development",
+            "instructor": "u2",
+            "category": "cat3",
+            "price": 2199,
+            "description": "Build Android and iOS apps with Flutter and Dart from zero to deploy",
+            "sections": [
+                {
+                    "id": "s1",
+                    "title": "Dart Language",
+                    "lectures": 9,
+                    "content": "Dart syntax, OOP, async/await, null safety"
+                },
+                {
+                    "id": "s2",
+                    "title": "Flutter Widgets",
+                    "lectures": 13,
+                    "content": "Stateless, stateful, layout widgets, navigation"
+                },
+                {
+                    "id": "s3",
+                    "title": "State Management",
+                    "lectures": 8,
+                    "content": "Provider, Riverpod and GetX patterns"
+                }
+            ],
+            "studentsEnrolled": [],
+            "ratings": [
+                4,
+                5,
+                4,
+                4,
+                5
+            ],
+            "rating": 4.4,
+            "views": 220,
+            "clicks": 67
+        },
+        {
+            "id": "c8",
+            "title": "SQL & Database Design",
+            "instructor": "u3",
+            "category": "cat2",
+            "price": 1299,
+            "description": "Learn SQL from basics to advanced — joins, indexing, stored procedures and normalization",
+            "sections": [
+                {
+                    "id": "s1",
+                    "title": "SQL Basics",
+                    "lectures": 10,
+                    "content": "SELECT, INSERT, UPDATE, DELETE, WHERE clauses"
+                },
+                {
+                    "id": "s2",
+                    "title": "Joins & Subqueries",
+                    "lectures": 8,
+                    "content": "INNER, LEFT, RIGHT JOIN, nested queries"
+                },
+                {
+                    "id": "s3",
+                    "title": "Database Design",
+                    "lectures": 7,
+                    "content": "Normalization, ER diagrams, indexing strategies"
+                }
+            ],
+            "studentsEnrolled": [],
+            "ratings": [
+                4,
+                4,
+                5,
+                4
+            ],
+            "rating": 4.3,
+            "views": 160,
+            "clicks": 44
+        },
+        {
+            "id": "c9",
+            "title": "DevOps with Docker & Kubernetes",
+            "instructor": "u2",
+            "category": "cat4",
+            "price": 3299,
+            "description": "Master containerization, CI/CD pipelines, and orchestration with Docker and K8s",
+            "sections": [
+                {
+                    "id": "s1",
+                    "title": "Docker Basics",
+                    "lectures": 11,
+                    "content": "Images, containers, Dockerfile, Docker Compose"
+                },
+                {
+                    "id": "s2",
+                    "title": "Kubernetes",
+                    "lectures": 13,
+                    "content": "Pods, deployments, services, ingress, Helm"
+                },
+                {
+                    "id": "s3",
+                    "title": "CI/CD Pipelines",
+                    "lectures": 8,
+                    "content": "GitHub Actions, Jenkins, automated deployments"
+                }
+            ],
+            "studentsEnrolled": [],
+            "ratings": [
+                5,
+                5,
+                4,
+                5
+            ],
+            "rating": 4.9,
+            "views": 280,
+            "clicks": 82
+        },
+        {
+            "id": "c10",
+            "title": "TypeScript for JavaScript Developers",
+            "instructor": "u3",
+            "category": "cat1",
+            "price": 1599,
+            "description": "Add strong typing to your JS code — interfaces, generics, decorators and more",
+            "sections": [
+                {
+                    "id": "s1",
+                    "title": "TS Basics",
+                    "lectures": 8,
+                    "content": "Types, interfaces, enums, type aliases"
+                },
+                {
+                    "id": "s2",
+                    "title": "Advanced Types",
+                    "lectures": 9,
+                    "content": "Generics, utility types, conditional types"
+                },
+                {
+                    "id": "s3",
+                    "title": "TS with React",
+                    "lectures": 7,
+                    "content": "Typed props, hooks, context and event handlers"
+                }
+            ],
+            "studentsEnrolled": [],
+            "ratings": [
+                5,
+                4,
+                5,
+                4,
+                5
+            ],
+            "rating": 4.6,
+            "views": 195,
+            "clicks": 58
+        }
+    ],
+    "users": [
+        {
+            "id": "u1",
+            "name": "Riya Sharma",
+            "email": "riya@gmail.com",
+            "password": "riya1234",
+            "role": "Student",
+            "enrolledCourses": [
+                "c3",
+                "c1"
+            ],
+            "wishlist": [
+                "c5",
+                "c9"
+            ],
+            "cart": [
+                "c6"
+            ]
+        },
+        {
+            "id": "u2",
+            "name": "Arjun Mehta",
+            "email": "arjun@gmail.com",
+            "password": "arjun1234",
+            "role": "Instructor",
+            "enrolledCourses": [],
+            "wishlist": [],
+            "cart": []
+        },
+        {
+            "id": "u3",
+            "name": "Priya Nair",
+            "email": "priya@gmail.com",
+            "password": "priya1234",
+            "role": "Instructor",
+            "enrolledCourses": [],
+            "wishlist": [],
+            "cart": []
+        },
+        {
+            "id": "u4",
+            "name": "Admin User",
+            "email": "admin@studynotion.com",
+            "password": "admin1234",
+            "role": "Admin",
+            "enrolledCourses": [],
+            "wishlist": [],
+            "cart": []
+        }
+    ],
+    "categories": [
+        {
+            "id": "cat1",
+            "name": "Web Development"
+        },
+        {
+            "id": "cat2",
+            "name": "Data Science"
+        },
+        {
+            "id": "cat3",
+            "name": "Mobile Development"
+        },
+        {
+            "id": "cat4",
+            "name": "Cloud Computing"
+        }
+    ]
+}
